@@ -24,12 +24,12 @@ a{color:inherit}
 .band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
 nav{position:sticky;top:0;z-index:5;background:var(--olive);color:var(--olive-ink);padding:12px max(5vw,16px)}
-nav .wrap{display:flex;gap:16px 24px;align-items:center;flex-wrap:wrap}
+nav .wrap{display:flex;justify-content:flex-end}
 nav b{font:400 20px Marcellus,serif;margin-right:auto}
-nav .scroll{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
-nav a{text-decoration:none;font-size:15px;white-space:nowrap;opacity:.9;padding-block:8px}
+nav .scroll{display:flex;gap:22px;max-width:100%;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-size:15px;white-space:nowrap;opacity:.9;padding-block:8px}
 nav a:hover{opacity:1;text-decoration:underline}
-@media(max-width:600px){nav b{width:100%}}
+@media(max-width:600px){nav .wrap{justify-content:flex-start}nav .scroll{gap:16px}nav a{font-size:14px}}
 
 /* hero */
 .hero{background:var(--olive);color:var(--olive-ink);padding-top:clamp(24px,4vw,56px)}
@@ -131,7 +131,7 @@ dialog button{position:fixed;top:12px;right:12px;width:44px;height:44px;border-r
 </head>
 <body>
 
-<nav><div class="wrap"><b>Camila Andrade</b>
+<nav><div class="wrap">
 <div class="scroll"><a href="#videos">Vídeos</a><a href="#la-verde">La Verde</a><a href="#marci">Óptica Marci</a><a href="#academicos">Projetos</a><a href="#contacto">Contacto</a></div></div></nav>
 
 <header class="hero band">
