@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio Camila Andrade</title>
+<meta name="claude:search" content="Portfólio pessoal de uma profissional de comunicação, marketing e eventos, com experiência, competências e trabalhos: reels e vídeos, posts e carrosséis para redes sociais, propostas de feed, cobertura de eventos e projetos académicos. Página única em rosa e verde-oliva, com galerias deslizantes, imagens ampliáveis, secção sobre, competências e contacto. Também chamado site de portfólio, CV visual ou book criativo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff7fa,#1b1714);--ink:light-dark(#2a2420,#f5ece8);--soft:light-dark(#6c5f58,#c9bab3);
+--pink:light-dark(#f8d4e1,#3a2730);--olive:light-dark(#5f6b3f,#3d4628);--olive-ink:#fbf4ec;--red:light-dark(#b3122e,#ff6b80);--line:light-dark(#ead3dc,#3a302c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,48px)}
+h3{font-size:24px}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--olive);color:var(--olive-ink);padding:12px max(5vw,16px)}
+nav .wrap{display:flex;gap:16px 24px;align-items:center;flex-wrap:wrap}
+nav b{font:400 20px Marcellus,serif;margin-right:auto}
+nav .scroll{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+nav a{text-decoration:none;font-size:15px;white-space:nowrap;opacity:.9;padding-block:8px}
+nav a:hover{opacity:1;text-decoration:underline}
+@media(max-width:600px){nav b{width:100%}}
+
+/* hero */
+.hero{background:var(--olive);color:var(--olive-ink);padding-top:clamp(24px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(40px,7vw,76px)}
+.hero .role{font-size:clamp(17px,2vw,20px);margin:18px 0 26px;max-width:36ch;opacity:.92}
+.tags{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0 0 28px;list-style:none}
+.tags li{background:var(--pink);color:#3a2730;border-radius:99px;padding:6px 16px;font-size:15px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:99px;background:#fbf4ec;color:#2a2420;text-decoration:none;font-weight:500}
+.btn.ghost{background:none;color:inherit;border:1px solid currentColor;margin-left:8px}
+.collage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end}
+.collage img{border-radius:14px;box-shadow:0 18px 40px rgb(0 0 0/.28)}
+.collage img:nth-child(2){transform:translateY(-36px)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.collage img:nth-child(2){transform:translateY(-18px)}}
+.stripes{height:28px;background:repeating-linear-gradient(90deg,var(--pink) 0 28px,var(--olive) 28px 56px)}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,72px)}
+.facts{display:grid;gap:18px;align-content:start}
+.facts div{border-top:1px solid var(--line);padding-top:12px}
+.facts span{display:block;color:var(--soft);font-size:14px}
+.facts strong{font-weight:500;font-size:17px}
+@media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* projects */
+.proj{border-top:1px solid var(--line)}
+.proj.alt{background:var(--pink)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:32px}
+.head .meta{color:var(--soft);font-size:15px;margin-bottom:10px}
+.head p{margin:0}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-size:14px;color:var(--soft)}
+.alt .chips li{border-color:light-dark(#e5b4c6,#5a3e4a)}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.rail figure{flex:0 0 clamp(220px,26vw,300px);scroll-snap-align:start;margin:0}
+.rail.wide figure{flex-basis:clamp(280px,44vw,520px)}
+figure button{all:unset;cursor:zoom-in;display:block;border-radius:14px;overflow:hidden;background:var(--line)}
+figure button{width:100%}
+.card figure img{aspect-ratio:16/10;object-fit:cover;object-position:top}
+figure button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+figure img{width:100%;transition:transform .4s}
+figure button:hover img{transform:scale(1.03)}
+figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.arrows{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid var(--ink);background:none;color:var(--ink);font-size:20px;cursor:pointer}
+.arrows button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(20px,3vw,40px)}
+.card h3{margin:16px 0 8px}
+.card .who{color:var(--soft);font-size:14px;margin-bottom:8px}
+
+/* skills */
+.skills{background:var(--olive);color:var(--olive-ink)}
+.skills .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:32px;margin-top:32px}
+.skills h3{font-size:22px;margin-bottom:12px}
+.skills ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.skills li{border-bottom:1px solid rgb(251 244 236/.2);padding-bottom:8px}
+.lang{display:grid;gap:12px}
+.lang div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
+.lang i{display:block;height:8px;border-radius:9px;background:rgb(251 244 236/.2)}
+.lang i b{display:block;height:100%;border-radius:9px;background:var(--pink)}
+
+/* contact */
+.contact{background:var(--pink);text-align:center}
+.contact h2{font-size:clamp(36px,6vw,64px);margin-bottom:16px}
+.contact p{margin-inline:auto}
+.contact .mail{font:400 clamp(20px,3vw,30px) Marcellus,serif;word-break:break-word;display:inline-block;margin:10px 0 22px}
+.contact .btn{background:var(--olive);color:#fbf4ec}
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}
+
+.vids{background:#1f1a17;color:#fbf4ec;--soft:#cdbfb8;--line:#3d3430}
+.vids .chips li{border-color:#4a3f3a}
+.vids .arrows button{border-color:#fbf4ec;color:#fbf4ec}
+.rail .v{flex-basis:clamp(190px,22vw,250px)}
+.rail .v.land{flex-basis:clamp(300px,48vw,480px)}
+.v button{position:relative;aspect-ratio:9/16}
+.v.land button{aspect-ratio:16/9}
+.v img{height:100%;object-fit:cover}
+.v button::after{content:"";position:absolute;inset:50% auto auto 50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:rgb(251 244 236/.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6v12l10-6z' fill='%232a2420'/%3E%3C/svg%3E") center/28px no-repeat;box-shadow:0 6px 20px rgb(0 0 0/.35)}
+.v em{position:absolute;right:10px;bottom:10px;background:rgb(0 0 0/.6);color:#fff;font:500 13px "DM Sans",sans-serif;padding:2px 8px;border-radius:6px;z-index:1}
+.v figcaption b{display:block;color:#fbf4ec;font-weight:500}
+dialog a{display:table;margin:14px auto 0;background:#fbf4ec;color:#2a2420;border-radius:99px;padding:10px 20px;text-decoration:none;font-weight:500}
+.exp .rows{display:grid;gap:0}
+.exp article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px 48px;border-top:1px solid var(--line);padding:24px 0}
+.exp h3{font-size:24px;margin-bottom:6px}
+.exp span{color:var(--soft);font-size:15px}
+.exp ul{margin:0;padding-left:1.1em;display:grid;gap:6px}
+.exp li::marker{color:var(--red)}
+@media(max-width:760px){.exp article{grid-template-columns:minmax(0,1fr)}}
+dialog{border:0;padding:0;background:none;max-width:min(92vw,720px);max-height:92vh}
+dialog::backdrop{background:rgb(20 16 14/.85)}
+dialog video{display:block;max-height:84vh;max-width:100%;margin:auto;border-radius:12px;background:#000}
+dialog img{max-height:84vh;width:auto;margin:auto;border-radius:12px}
+dialog p{color:#fbf4ec;text-align:center;margin:10px auto 0}
+dialog button{position:fixed;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fbf4ec;color:#2a2420;font-size:22px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}figure img{transition:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><b>Camila Andrade</b>
+<div class="scroll"><a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#videos">Vídeos</a><a href="#la-verde">La Verde</a><a href="#marci">Óptica Marci</a><a href="#academicos">Estratégia</a><a href="#contacto">Contacto</a></div></div></nav>
+
+<header class="hero band">
+<div class="wrap">
+<div>
+<h1>Camila Andrade</h1>
+<p class="role">Comunicação, marketing e eventos. Licenciada em Comunicação Social e Cultural pela Universidade Católica Portuguesa, em Lisboa.</p>
+<ul class="tags"><li>Marketing</li><li>Marketing digital</li><li>Comunicação e PR</li><li>Eventos</li><li>Conteúdo e vídeo</li></ul>
+<a class="btn" href="#la-verde">Ver trabalhos</a><a class="btn ghost" href="#contacto">Contacto</a>
+</div>
+<div class="collage">
+<img src="img/verde-1.jpg" alt="Post Spooky season para a Gelataria La Verde">
+<img src="img/marci-4.jpg" alt="Post Todos estão online para a Óptica Marci">
+<img src="img/verde-4.jpg" alt="Post O quanto gostas de matcha para a Gelataria La Verde">
+</div>
+</div>
+</header>
+<div class="stripes" aria-hidden="true"></div>
+
+<section id="sobre" class="about band"><div class="wrap">
+<h2>Sobre mim</h2>
+<div>
+<p>Licenciei-me em Comunicação Social e Cultural na Universidade Católica Portuguesa em junho de 2026, com foco em marketing e comunicação digital, e fiz Erasmus na Università Cattolica del Sacro Cuore, em Milão, onde aprofundei branding, social media marketing, KPIs e planeamento estratégico.</p>
+<p>Trabalhei em produção, booking e casting, em mediação cultural e atendimento de luxo numa galeria de arte, na promoção e coordenação de equipas em grandes eventos e na comunicação digital de marcas. Penso a estratégia, falo com o público certo e também sei pôr a mão na massa: planear, produzir, filmar e publicar.</p>
+<div class="facts" style="margin-top:28px;grid-template-columns:repeat(2,minmax(0,1fr))">
+<div><span>Base</span><strong>Lisboa, Portugal</strong></div>
+<div><span>Formação</span><strong>Comunicação Social e Cultural, UCP (2026)</strong></div>
+<div><span>Erasmus</span><strong>Università Cattolica, Milão</strong></div>
+<div><span>Línguas</span><strong>Português, inglês, espanhol</strong></div>
+</div>
+</div>
+</div></section>
+
+<section id="experiencia" class="band exp"><div class="wrap">
+<div class="head">
+<div><div class="meta">Percurso</div><h2>Experiência</h2></div>
+<div><p>Marketing, comunicação, eventos e produção, em marcas, cultura e entretenimento.</p></div>
+</div>
+<div class="rows">
+<article><div><h3>Produção, booking e casting</h3><span>Bendita Casting e Talent · estágio de 3 meses</span></div><ul><li>Pesquisa de perfis na base de dados e prospeção de novos talentos online e nas redes sociais</li><li>Redação e envio de casting calls, contacto com talentos por telefone e email</li><li>Organização de filmagens: horários, transportes e autorizações de trabalho de menores</li><li>Apoio direto em castings e sessões fotográficas</li></ul></article>
+<article><div><h3>Assistente de galeria e criadora de conteúdo</h3><span>Arca Gallery, The One Palácio da Anunciada (hotel 5 estrelas) · 6 meses</span></div><ul><li>Atendimento de luxo e acompanhamento de visitantes</li><li>Mediação cultural entre as obras e o público, em português e inglês</li><li>Fotografia, vídeo e legendas para as redes sociais da galeria</li></ul></article>
+<article><div><h3>Promotora e coordenação de equipas</h3><span>FIL: Lisboa Games Week (Rádio Popular) e SBC Summit · 2025</span></div><ul><li>Atendimento ao público e promoção de produto em eventos de grande escala</li><li>Organização e supervisão de equipas em operações interiores e exteriores</li></ul></article>
+<article><div><h3>Comunicação digital e redes sociais</h3><span>Gelataria La Verde, Óptica Marci, Terapia de Pagode no Lust in Rio, Hillsong Portugal (voluntária) · 2025 até hoje</span></div><ul><li>Propostas de feed e campanhas sazonais alinhadas com o tom de voz de cada marca</li><li>Captação, edição e publicação para Instagram e TikTok</li><li>Cobertura de eventos ao vivo</li></ul></article>
+</div>
+</div></section>
+
+<section id="videos" class="proj band vids"><div class="wrap">
+<div class="head">
+<div><div class="meta">Captação e edição</div><h2>Vídeos</h2></div>
+<div><p>Reels e stories filmados e editados em Premiere Pro, After Effects e CapCut: humor e trends para a La Verde, produto para a Óptica Marci e cobertura ao vivo de eventos.</p>
+<ul class="chips"><li>Reels</li><li>Trends</li><li>Captação ao vivo</li><li>Ajuste de cor</li></ul></div>
+</div>
+<div class="rail" id="rv"></div>
+<div class="arrows" data-for="rv"><button aria-label="Anterior">‹</button><button aria-label="Seguinte">›</button></div>
+</div></section>
+
+<section id="la-verde" class="proj alt band"><div class="wrap">
+<div class="head">
+<div><div class="meta">Cliente · Gelataria em Lisboa</div><h2>Gelataria La Verde</h2></div>
+<div><p>Captação, ajuste de cor e edição de conteúdo, mais uma proposta de feed para a temporada de outono: pumpkin spice contra matcha, com a paleta verde, creme e frutos vermelhos da marca.</p>
+<ul class="chips"><li>Proposta de feed</li><li>Fotografia</li><li>Posts estáticos</li><li>Sazonal</li></ul></div>
+</div>
+<div class="rail" id="r1"></div>
+<div class="arrows" data-for="r1"><button aria-label="Anterior">‹</button><button aria-label="Seguinte">›</button></div>
+</div></section>
+
+<section id="marci" class="proj band"><div class="wrap">
+<div class="head">
+<div><div class="meta">Cliente · Ótica</div><h2>Óptica Marci</h2></div>
+<div><p>Carrossel e posts minimalistas em branco e preto, com uma única palavra em vermelho para o destaque. Inclui o lançamento da tecnologia clip-on, uma sessão fotográfica na loja e reels como o “presente de Natal perfeito”.</p>
+<ul class="chips"><li>Carrossel</li><li>Copywriting</li><li>Fotografia</li><li>Captação e edição</li></ul></div>
+</div>
+<div class="rail" id="r2"></div>
+<div class="arrows" data-for="r2"><button aria-label="Anterior">‹</button><button aria-label="Seguinte">›</button></div>
+</div></section>
+
+<section id="academicos" class="proj alt band"><div class="wrap">
+<div class="head">
+<div><div class="meta">Universidade Católica Portuguesa</div><h2>Marketing e estratégia</h2></div>
+<div><p>Projetos académicos de estratégia de marca, marketing experiencial, análise de plataformas digitais e UX.</p></div>
+</div>
+<div class="grid2" id="cards"></div>
+</div></section>
+
+<section class="skills band"><div class="wrap">
+<h2>Competências</h2>
+<div class="cols">
+<div><h3>Marketing e estratégia</h3><ul><li>Planeamento estratégico</li><li>Branding</li><li>KPIs e métricas</li><li>Personas e calendário editorial</li></ul></div>
+<div><h3>Comunicação e eventos</h3><ul><li>Mediação cultural e relação com o público</li><li>Contacto com talentos e clientes</li><li>Produção, booking e casting</li><li>Coordenação de equipas</li></ul></div>
+<div><h3>Digital e ferramentas</h3><ul><li>Gestão de Instagram e TikTok</li><li>Premiere Pro, After Effects, CapCut</li><li>Canva, Figma</li><li>Microsoft 365</li></ul></div>
+<div><h3>Línguas</h3><div class="lang">
+<div>Português<i><b style="width:100%"></b></i></div>
+<div>Inglês<i><b style="width:80%"></b></i></div>
+<div>Espanhol<i><b style="width:55%"></b></i></div>
+</div></div>
+</div>
+</div></section>
+
+<section id="contacto" class="contact band"><div class="wrap">
+<h2>Vamos trabalhar juntos?</h2>
+<p>Disponível para marketing, marketing digital, comunicação e PR, eventos e criação de conteúdo.</p>
+<a class="mail" href="mailto:camilaamaralandrade@gmail.com">camilaamaralandrade@gmail.com</a><br>
+<a class="btn" href="mailto:camilaamaralandrade@gmail.com">Enviar email</a>
+</div></section>
+
+<footer>Camila Andrade · Lisboa · Trabalhos criados no Canva</footer>
+
+<dialog id="lb"><button aria-label="Fechar">×</button><img alt=""><video id="lbvid" controls playsinline hidden></video><p></p><a id="lbv" href="https://www.canva.com/d/1Xl5fklqjdAZlMY" hidden>Ver o vídeo no Canva</a></dialog>
+
+<script>
+{
+const sets={
+r1:[["verde-1","Spooky season: de qual lado estás?"],["verde-grid","Feed publicado"],["verde-feed","Proposta de feed de outono"],["verde-2","Pumpkin Spice Season"],["verde-4","O quanto gostas de matcha? Sim."],["verde-5","Na loja"],["verde-3","Its never too late to"],["verde-6","Swirl de frutos vermelhos"]],
+r2:[["marci-1","Não somos apenas um par de óculos."],["marci-2","Somos dois. Tecnologia clip-on"],["marci-consulta","Já marcaste a tua consulta gratuita?"],["marci-4","Todos estão online, mas nem todos estão focados"],["marci-3","Captação na loja"],["marci-f1","Sessão fotográfica: sacos Marci"],["marci-f2","Estojo Marci no balcão"],["marci-f3","Ajuste de óculos na loja"],["marci-f4","Bastidores: handmade in Portugal"]]};
+const fig=([f,c])=>`<figure><button data-src="img/${f}.jpg" data-cap="${c}"><img src="img/${f}.jpg" alt="${c}" loading="lazy"></button><figcaption>${c}</figcaption></figure>`;
+const vids=[
+["v-verde-nunca","Gelataria La Verde","Nunca é demasiado tarde para gelado","0:12","","verde-nunca"],
+["v-verde-triste","Gelataria La Verde","Às vezes triste, às vezes feliz","0:08","","verde-triste"],
+["v-verde-relationship","Gelataria La Verde","When you’re in a relationship…","0:13","","verde-relationship"],
+["v-verde-initiative","Gelataria La Verde","My boss said I don’t show initiative","0:15","","verde-initiative"],
+["v-verde-gelato","Gelataria La Verde","Gelato italian style","0:06","","verde-gelato"],
+["v-pagode","Terapia de Pagode, Lust in Rio","Cobertura do evento","0:28","land","pagode"],
+["v-hillsong-1","Hillsong Portugal","Momentos do culto","1:00","","hillsong-1"],
+["v-marci-oculos","Óptica Marci","Consegues adivinhar de que são feitos estes óculos?","0:12","","marci-oculos"],
+["v-marci-natal","Óptica Marci","Unboxing ASMR: o presente de Natal perfeito","0:21","","marci-natal"],
+["v-marci-clipon","Óptica Marci","Não somos apenas um par de óculos. Somos dois.","0:05","","marci-clipon"],
+["v-hillsong-2","Hillsong Portugal","Seja a ti, Senhor","0:13"],
+["v-superbock","Projeto académico","Super Bock nos Santos Populares","0:10"]];
+document.getElementById('rv').innerHTML=vids.map(([f,c,t,d,l,m])=>`<figure class="v ${l||''}"><button data-src="img/${f}.jpg" data-cap="${c}: ${t}" data-video${m?` data-mp4="video/${m}.mp4"`:''}><img src="img/${f}.jpg" alt="${t}" loading="lazy"><em>${d}</em></button><figcaption><b>${c}</b>${t}</figcaption></figure>`).join('');
+for(const id in sets)document.getElementById(id).innerHTML=sets[id].map(fig).join('');
+
+const cards=[
+["kitkat","KitKat: campanha “Summer Break”","Proposta de social media","Estratégia para reforçar a KitKat no TikTok com vídeos curtos, trends e parcerias com festivais e cinemas: persona, calendário de conteúdos de julho e as fases incursion, habituation, adaptation e redirection."],
+["cinema","Cinema City Campo Pequeno","Com Nuno Sousa","Proposta para transformar o lobby num espaço instagramável: photobooth “Cinema retrô” nas cores azul e branco da marca, com toques castanhos da Golden Age e parceria com influencers."],
+["pingo","Análise crítica da app O Meu Pingo Doce","Atividade prática 8","Leitura da app à luz da dataficação, algoritmização e mercantilização, com propostas de melhoria e protótipo: cupões sem ativação repetida e letra legível para o público sénior."],
+["persona","Plataforma de vídeos UGC","Personas e cenários de utilização","Conceito de site que liga empresas a criadores de UGC, com duas personas (gestora de marketing e criador emergente), objetivos, dificuldades e cenários de uso."],
+["catolica","Open Space da Faculdade","Católica, Faculdade de Ciências Humanas","Post para divulgar os espaços de estudo da faculdade junto dos alunos."]];
+document.getElementById('cards').innerHTML=cards.map(([f,t,w,d])=>`<article class="card"><figure><button data-src="img/${f}.jpg" data-cap="${t}"><img src="img/${f}.jpg" alt="${t}" loading="lazy"></button></figure><h3>${t}</h3><div class="who">${w}</div><p>${d}</p></article>`).join('');
+
+const lv=document.getElementById('lbvid');document.getElementById('lb').addEventListener('close',()=>{lv.pause();lv.removeAttribute('src');lv.load()});
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');
+document.addEventListener('click',e=>{
+const b=e.target.closest('figure button');
+if(b){const m=b.dataset.mp4;lv.hidden=!m;li.hidden=!!m;document.getElementById('lbv').hidden=!('video' in b.dataset)||!!m;if(m){lv.poster=b.dataset.src;lv.src=m;lv.play().catch(()=>{})}li.src=b.dataset.src;li.alt=b.dataset.cap;lp.textContent=b.dataset.cap;lb.showModal();return}
+if(e.target===lb||e.target.closest('dialog > button'))lb.close();
+const a=e.target.closest('.arrows button');
+if(a){const r=document.getElementById(a.parentElement.dataset.for);const step=r.firstElementChild.offsetWidth+16;r.scrollBy({left:a===a.parentElement.firstElementChild?-step:step,behavior:'smooth'})}
+});
+document.querySelectorAll('.rail').forEach(r=>{r.tabIndex=0;r.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();r.scrollBy({left:(e.key==='ArrowRight'?1:-1)*(r.firstElementChild.offsetWidth+16),behavior:'smooth'})}})});
+}
+</script>
+</body>
+</html>
